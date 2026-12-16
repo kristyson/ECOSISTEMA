@@ -1,0 +1,39 @@
+{
+  "from": "2026-06-01",
+  "to": "2026-11-29",
+  "sales": 1406,
+  "online": 541,
+  "expenses": 60,
+  "sessions": 63,
+  "enrollments": 1085,
+  "cash_sessions": 157,
+  "cancelled": 72,
+  "products": 8,
+  "checks": {
+    "foreign_keys": true,
+    "sale_totals": true,
+    "stock": true,
+    "cash": true,
+    "capacity": true
+  },
+  "totals": {
+    "physical_cents": 16166140,
+    "online_cents": 3526270,
+    "expenses_cents": 4083169
+  },
+  "pending_demo_orders": 6,
+  "api_verified": true,
+  "url": "https://museu-unicap-demonstracao.museu-unicap-ecossistema.workers.dev",
+  "database_id": "1fe7210c-05b6-47e2-9ea4-d486ed57d458",
+  "version_id": "b22c4cf8-993c-43c2-b2e6-3519486891eb",
+  "rotation_360_published": true,
+  "free_enrollment_published": true,
+  "free_enrollment_browser_verified": true,
+  "ticket_code_browser_verified": true,
+  "additional_test_activity": "[DEMO] Teste de inscrição e entrada",
+  "dashboard_visual_summary_published": true,
+  "dashboard_print_report_published": true,
+  "dashboard_logic_tests_passed": 2,
+  "dashboard_assets_http_verified": true,
+  "dashboard_visual_browser_verified": false
+}

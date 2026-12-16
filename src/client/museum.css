@@ -1,0 +1,323 @@
+/* Unicap palette, with an editorial museum layout. Local assets and native WebGL. */
+:root {
+  --wine: #690013;
+  --red: #9c001c;
+  --gold: #c8b06e;
+  --gold-dark: #9d7628;
+  --ink: #292622;
+  --paper: #f8f7f3;
+  --muted: #79736c;
+  --line: #e5e1d9;
+  --green: var(--wine);
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+::selection { color: white; background: var(--wine); }
+button, a, input, select, textarea { transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline-color: var(--gold-dark); }
+input, select, textarea { color: var(--ink); border-color: #dcd6cc; border-radius: 2px; }
+input:focus, select:focus, textarea:focus { outline-color: #b9a477; }
+input[readonly] { background: #f1eee7; color: #847a6b; }
+label { color: #655c52; }
+.primary { background: var(--wine); border-radius: 2px; }
+.primary:hover { background: var(--red); }
+.secondary { color: var(--wine); border-color: #dcd5c9; border-radius: 2px; }
+.secondary:hover { background: #f3eee5; }
+.checkbox input { accent-color: var(--wine); }
+.avatar { background: #eee5de; color: var(--wine); }
+.status-dot { background: var(--gold-dark); }
+.search { border-color: var(--line); border-radius: 2px; }
+.search input { color: var(--ink); }
+.search:focus-within { outline-color: var(--gold); }
+.search > span { color: #92806d; }
+.toast { background: var(--wine); border-radius: 3px; }
+.toast.error { background: #963e2e; }
+.panel, .metric, .product-card { border-color: var(--line); border-radius: 3px; }
+.panel-heading { padding: 23px; }
+.panel-heading h2 { font-weight: 550; }
+.count { background: #f0ece2; color: #8e7d5b; }
+th { background: #faf9f6; color: #8e8173; font-size: 10px; letter-spacing: .4px; }
+td { border-color: #efebe4; }
+.badge { border-radius: 2px; }
+.badge.neutral { background: #f1eee7; color: #82796b; }
+.badge.amber { background: #f6efdb; color: #805d16; }
+.stock-warning { color: #916d24; }
+.empty { color: #ad9a7c; }
+.empty h3 { color: #6c6052; }
+.empty p { color: #8f8578; }
+.mini-product, .product-thumb { background: #f0ece3; color: #ae9877; border-radius: 2px; }
+.loading, .boot { color: #8d7a62; }
+.hint { color: #8d8173; }
+dialog { border-color: #ddd6ca; border-radius: 4px; box-shadow: 0 24px 100px #32000b29; }
+dialog::backdrop { background: #29000c77; }
+.modal-heading h2 { font-family: Georgia, serif; font-weight: 400; font-size: 26px; }
+.close { color: #887665; }
+.modal-footer { border-color: var(--line); }
+
+/* Navigation borrows the quiet hierarchy of exhibition indexes. */
+.sidebar { width: 248px; padding: 33px 20px 26px; background: #f0ede6; border-color: #e0dbd1; }
+.brand { align-items: flex-start; padding: 0 12px; gap: 13px; font-size: 27px; line-height: .96; letter-spacing: -1.2px; font-weight: 600; }
+.brand small { color: #928573; font-size: 7px; letter-spacing: 1.2px; margin-top: 13px; font-weight: 500; white-space: nowrap; }
+.brand-mark { border-radius: 0; width: 40px; height: 48px; background: none; color: var(--wine); font-family: Georgia, serif; font-size: 35px; display: block; line-height: .65; margin-top: 3px; }
+.brand-mark span { display: block; color: var(--wine); font-size: 33px; margin: 0 0 0 8px; letter-spacing: -4px; }
+.nav-caption { display: flex; justify-content: space-between; font-size: 8px; letter-spacing: 1.6px; color: #948570; margin: 52px 12px 18px; padding-bottom: 13px; border-bottom: 1px solid #dad3c5; }
+.nav-caption > span { color: var(--wine); }
+.nav-item { border-radius: 2px; padding: 14px 12px; margin-bottom: 4px; gap: 12px; color: #756d62; font-size: 12px; }
+.nav-item svg { width: 18px; height: 18px; stroke-width: 1.4; }
+.nav-item.active { color: var(--wine); background: #e6ded2; font-weight: 600; }
+.nav-item:hover { background: #e9e3d9; }
+.nav-index { margin-left: auto; font-size: 8px; color: #a9977c; font-weight: 400; }
+.nav-item.active .nav-index { color: var(--wine); }
+.sidebar-bottom { border-color: #dcd4c6; font-size: 10px; color: #8d7b62; padding: 24px 12px 0; }
+.sidebar-bottom small { color: #a19076; font-size: 7px; letter-spacing: 1.1px; padding: 0; margin-top: 9px; }
+.sidebar-seal { font-family: Georgia, serif; color: #b7a68a; font-size: 22px; line-height: 1.2; letter-spacing: -.5px; margin-bottom: 28px; }
+.workspace { margin-left: 248px; width: calc(100% - 248px); }
+.topbar { height: 73px; background: var(--paper); font-size: 10px; }
+.topbar > span { color: #8e8170; }
+.topbar b { color: var(--wine); font-size: 9px; font-weight: 650; letter-spacing: 2px; }
+.topbar-divider { color: #c9bda7; margin: 0 12px; }
+.topbar .user-email { font-size: 10px; color: #867965; }
+.workspace main { margin-top: 0; padding-top: 33px; }
+.breadcrumb { letter-spacing: 1.6px; font-size: 8px; color: #8b7b64; font-weight: 500; }
+.breadcrumb span { color: #aaa08f; }
+.page-heading h1 { font-size: 38px; letter-spacing: -1.7px; font-weight: 500; }
+.heading-period { color: var(--red); }
+.page-heading p { color: #8c8070; font-size: 12px; }
+.date-pill { background: transparent; border-color: #ddd5c6; border-radius: 2px; font-size: 10px; color: #8b7b60; padding: 10px 13px; }
+.workspace footer { border-color: var(--line); color: #9a8b74; font-size: 9px; }
+.workspace footer span { font-size: 8px; letter-spacing: 1.5px; }
+
+/* Museum entry. The object is a procedural form, never a claimed collection item. */
+.museum-login { min-height: 100svh; grid-template-columns: minmax(0, 1.12fr) minmax(400px, 1fr); background: var(--paper); }
+.museum-login .login-story { background: var(--wine); min-height: 780px; padding: 35px 44px 23px; display: block; position: relative; overflow: hidden; }
+.museum-login .login-story::after { display: none; }
+.museum-masthead { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; position: relative; z-index: 2; }
+.institution-name { text-decoration: none; font-size: 8px; letter-spacing: 1.25px; line-height: 1.7; color: #e4d5b7; position: relative; padding-right: 22px; }
+.institution-name > span { position: absolute; right: 0; top: 0; font-size: 16px; }
+.masthead-location { font-size: 7px; letter-spacing: 1.6px; color: #c6a39e; padding-top: 3px; }
+.museum-title { position: relative; z-index: 2; margin-top: 57px; pointer-events: none; }
+.museum-title .eyebrow { color: #d0bca1; font-size: 8px; letter-spacing: 1.9px; }
+.museum-login .museum-title h1 { font-family: "Segoe UI", Arial, sans-serif; font-size: clamp(76px, 8vw, 134px); line-height: .87; font-weight: 400; letter-spacing: -.075em; margin: 24px 0 22px -6px; }
+.museum-title h1 > span { display: block; }
+.museum-title .title-period { color: var(--gold); }
+.museum-login .museum-title p { font-size: 12px; color: #dcc8bd; line-height: 1.75; max-width: 300px; margin-left: 2px; }
+.login-specimen { position: absolute; inset: 305px 5px 65px 18%; }
+.login-specimen .specimen-coordinates { display: none; }
+.museum-index { position: absolute; bottom: 26px; left: 44px; right: 44px; border-top: 1px solid #a6515c80; padding-top: 17px; display: flex; gap: 20px; color: #d3bdb2; font-size: 7px; letter-spacing: 1.8px; }
+.museum-index > span:last-child { margin-left: auto; color: #c8b06e; letter-spacing: 1px; }
+.museum-login .login-form { padding: 0 55px; display: flex; flex-direction: column; justify-content: center; position: relative; min-height: 780px; }
+.login-topline { display: flex; justify-content: space-between; align-items: center; font-size: 7px; color: #9f9079; letter-spacing: 1.1px; position: absolute; top: 37px; left: 45px; right: 45px; gap: 12px; }
+.access-label { font-size: 7px; color: #8e7c63; white-space: nowrap; }
+.access-label > span { width: 4px; height: 4px; border-radius: 50%; background: var(--gold-dark); display: inline-block; margin-right: 5px; vertical-align: 2px; }
+.museum-login .login-card { max-width: 370px; margin: 70px auto; }
+.section-index { font-size: 8px; letter-spacing: 1.4px; color: #8f7a58; }
+.museum-login .login-card h2 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(31px, 2.75vw, 43px); font-weight: 400; line-height: 1.18; letter-spacing: -1.4px; margin: 22px 0 17px; }
+.museum-login .login-card h2 em { color: var(--wine); font-weight: 400; }
+.museum-login .login-card > p { color: #928674; font-size: 11px; line-height: 1.85; margin-bottom: 37px; }
+.museum-login label { font-size: 10px; color: #746754; font-weight: 500; margin-bottom: 19px; }
+.museum-login input { background: transparent; border-radius: 2px; border-color: #d9d1c3; height: 47px; font-size: 11px; padding: 12px 13px; }
+.museum-login input::placeholder { color: #b0a28e; }
+.museum-login .primary { border-radius: 2px; min-height: 49px; margin-top: 27px; font-size: 11px; font-weight: 500; padding: 15px 18px; }
+.museum-login .primary > span { font-size: 21px; font-weight: 300; line-height: 1; }
+.museum-login .login-note { display: flex; align-items: flex-start; gap: 12px; color: #a0927c; border-color: #e0d8c9; padding-top: 20px; margin-top: 30px; font-size: 9px; line-height: 1.8; }
+.note-symbol { color: var(--gold-dark); font-size: 18px; line-height: 1.3; }
+.museum-login .login-footer { display: flex; justify-content: space-between; gap: 15px; position: absolute; bottom: 28px; left: 45px; right: 45px; padding: 0; border: none; font-size: 7px; letter-spacing: .8px; color: #a69880; }
+.login-footer a { text-decoration: none; color: #8d7650; letter-spacing: 0; font-size: 9px; }
+
+.specimen { position: relative; height: 100%; width: 100%; color: var(--gold); isolation: isolate; }
+.specimen-canvas { width: 100%; height: 100%; display: block; position: absolute; inset: 0; z-index: 1; cursor: crosshair; }
+.specimen-orbit { width: 64%; aspect-ratio: 1; border: 1px solid #bc6e7738; border-radius: 50%; position: absolute; left: 18%; top: 16%; transform: rotateX(55deg) rotateZ(-25deg); }
+.specimen-orbit::before, .specimen-orbit::after { content: ''; position: absolute; width: 8px; height: 8px; border: 1px solid #c8b06e5e; background: var(--wine); border-radius: 50%; top: 50%; left: -4px; }
+.specimen-orbit::after { left: auto; right: -4px; }
+.specimen-coordinates { position: absolute; inset: 8px 20px auto 20px; display: flex; justify-content: space-between; font-size: 6px; color: #c49f91; letter-spacing: 1.3px; z-index: 2; }
+.specimen-caption { position: absolute; bottom: 27px; left: 22px; right: 22px; display: flex; align-items: center; justify-content: space-between; z-index: 2; gap: 10px; }
+.specimen-caption b { font-family: Georgia, serif; font-size: 20px; font-style: italic; color: #e4d8ba; font-weight: 400; }
+.specimen-caption small { font-size: 8px; color: #c8a99d; line-height: 1.7; margin-top: 4px; }
+.specimen-controls { display: flex; gap: 6px; }
+.specimen-controls button { background: #69001388; color: #d8be9b; border: 1px solid #b57e7266; border-radius: 2px; font-size: 8px; padding: 8px 10px; min-height: 30px; }
+.specimen-controls button:hover, .specimen-controls button[aria-pressed=true] { border-color: var(--gold); background: #853327; color: #f3e7c8; }
+.specimen-controls button[data-specimen=pause] { min-width: 31px; }
+.specimen-disclaimer { position: absolute; bottom: 6px; left: 22px; font-size: 6px; color: #bb8e86; letter-spacing: .6px; z-index: 2; }
+.specimen-fallback { display: none; position: absolute; width: 80%; height: 80%; top: 8%; left: 10%; color: #d0b57e; }
+.specimen-static .specimen-fallback { display: block; }
+.specimen-static .specimen-canvas, .specimen-static .specimen-controls { display: none; }
+
+/* A compact curatorial introduction leaves the operational tools in focus. */
+.museum-welcome { border-radius: 3px; min-height: 306px; padding: 30px 34px; background: var(--wine); }
+.welcome-copy { z-index: 2; position: relative; width: 55%; pointer-events: none; }
+.welcome-copy button { pointer-events: auto; }
+.welcome-copy .eyebrow { font-size: 7px; letter-spacing: 1.8px; color: #c8a99d; }
+.museum-welcome h2 { font-family: Georgia, serif; font-size: clamp(33px, 3.5vw, 47px); font-weight: 400; letter-spacing: -1.3px; line-height: 1.1; margin: 19px 0 12px; }
+.museum-welcome h2 em { color: #d7bf89; font-weight: 400; }
+.museum-welcome p { color: #d0b9af; font-size: 10px; line-height: 1.9; margin: 0; }
+.cream { background: #ebe1c9; color: var(--wine); border-radius: 2px; font-weight: 500; font-size: 10px; padding: 12px 15px; margin-top: 21px; gap: 27px; }
+.cream:hover { background: #f6efdd; }
+.cream span { font-size: 17px; }
+.welcome-specimen { position: absolute; inset: 0 10px 0 54%; }
+.specimen-compact .specimen-coordinates { top: 18px; font-size: 5px; right: 14px; left: 15px; }
+.specimen-compact .specimen-caption { bottom: 29px; right: 15px; left: 15px; }
+.specimen-compact .specimen-caption b { font-size: 15px; }
+.specimen-compact .specimen-caption small { font-size: 6px; }
+.specimen-compact .specimen-controls button { padding: 6px 7px; font-size: 7px; min-height: 26px; }
+.specimen-compact .specimen-disclaimer { font-size: 5px; bottom: 13px; left: 15px; }
+.section-title { margin-top: 30px; margin-bottom: 19px; }
+.section-title h2 { font-size: 16px; font-weight: 500; letter-spacing: -.3px; }
+.section-title .section-number { font-size: 8px; color: var(--gold-dark); letter-spacing: 1px; margin-right: 10px; }
+.section-title > span { font-size: 9px; color: #a4937b; }
+.metric { position: relative; padding: 22px; }
+.metric > div { color: #8b7e6b; font-size: 10px; }
+.metric svg { color: #b6a37b; stroke-width: 1.2; width: 18px; height: 18px; }
+.metric strong { font-size: 28px; font-weight: 450; letter-spacing: -1px; margin: 19px 0 10px; font-variant-numeric: tabular-nums; }
+.metric small { color: #a49884; font-size: 9px; }
+.metric::after { content: ''; height: 2px; width: 23px; background: #c8b06e88; position: absolute; bottom: 0; left: 22px; }
+.dashboard-grid { gap: 19px; }
+.stock-list strong { color: #7c6337; }
+.stock-list .danger { color: var(--red); }
+.product-art { background: #eeeae2; color: #b4a489; }
+.product-art > svg { stroke-width: .8; }
+.product-card { transition: border-color .2s, box-shadow .2s, transform .3s; }
+.product-card:hover:not(:disabled) { border-color: #b7a07a; box-shadow: 0 10px 25px #3a210b0b; transform: translateY(-3px); }
+.product-category { color: #a38a61; }
+.product-price { color: #4e3826; }
+.product-price > span { color: var(--wine); background: #eee6d8; border-radius: 2px; }
+.quantity button { color: var(--wine); background: #f1ebe0; border-radius: 2px; }
+.cart-total strong { color: var(--wine); }
+.roadmap-intro h2 { font-size: 32px; color: var(--wine); }
+.step-number { color: #c2ac7c; }
+.roadmap-step p { color: #958774; }
+
+/* Short entrance and tactile controls, with reduced motion respected. */
+@keyframes museum-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+.museum-title, .museum-login .login-card { animation: museum-enter .75s ease-out both; }
+.museum-login .login-card { animation-delay: .12s; }
+#content > *, .page-heading { animation: museum-enter .45s ease-out both; }
+.metrics .metric:nth-child(2) { animation-delay: .05s; }
+.metrics .metric:nth-child(3) { animation-delay: .1s; }
+.metrics .metric:nth-child(4) { animation-delay: .15s; }
+
+@media (min-width: 1500px) {
+  .museum-login .login-story { padding-left: 65px; padding-right: 65px; }
+  .museum-index { left: 65px; right: 65px; }
+  .museum-title { margin-top: 65px; }
+  .login-specimen { inset: 310px 15px 70px 20%; }
+}
+@media (max-width: 1200px) {
+  .sidebar { width: 212px; padding-left: 13px; padding-right: 13px; }
+  .workspace { margin-left: 212px; width: calc(100% - 212px); }
+  .brand { font-size: 24px; }
+  .brand small { font-size: 6px; }
+  .museum-login { grid-template-columns: 1fr 1fr; }
+  .museum-login .login-story { padding-left: 32px; padding-right: 32px; }
+  .museum-login .login-form { padding: 0 37px; }
+  .login-topline { left: 35px; right: 35px; font-size: 6px; letter-spacing: .8px; }
+  .museum-login .login-footer { left: 35px; right: 35px; }
+  .museum-title { margin-top: 65px; }
+  .museum-login .museum-title h1 { font-size: 97px; }
+  .masthead-location { font-size: 6px; }
+  .museum-index { left: 32px; right: 32px; gap: 15px; font-size: 6px; }
+  .login-specimen { inset: 322px -12px 66px 9%; }
+  .museum-welcome { min-height: 305px; padding: 29px; }
+  .metric { padding: 18px; }
+  .metric strong { font-size: 25px; }
+}
+@media (max-width: 900px) {
+  .sidebar { width: 78px; padding: 29px 11px 20px; }
+  .brand { justify-content: center; padding: 0; }
+  .brand > span:last-child, .nav-caption, .sidebar-bottom, .nav-index { display: none; }
+  .nav-label { font-size: 0; }
+  .nav-item { justify-content: center; padding: 15px; }
+  .sidebar nav { margin-top: 42px; }
+  .workspace { margin-left: 78px; width: calc(100% - 78px); }
+  .museum-login { grid-template-columns: 1fr 1fr; }
+  .museum-login .login-story { min-height: 740px; padding: 28px 27px; }
+  .museum-login .login-form { min-height: 740px; padding: 0 30px; }
+  .museum-login .museum-title h1 { font-size: 82px; }
+  .museum-title { margin-top: 69px; }
+  .museum-title .eyebrow { font-size: 6px; letter-spacing: 1.3px; }
+  .institution-name { font-size: 7px; letter-spacing: .8px; }
+  .masthead-location { display: none; }
+  .login-specimen { inset: 330px -25px 70px -5px; }
+  .museum-login .login-card h2 { font-size: 31px; letter-spacing: -1.1px; }
+  .museum-login .login-card > p { font-size: 10px; }
+  .login-topline { left: 30px; right: 30px; top: 30px; }
+  .login-topline > span:first-child { display: none; }
+  .login-topline { justify-content: flex-end; }
+  .museum-login .login-footer { left: 30px; right: 30px; font-size: 6px; letter-spacing: .3px; }
+  .login-footer a { font-size: 8px; }
+  .museum-index { left: 27px; right: 27px; gap: 13px; }
+  .museum-index > span:last-child { display: none; }
+  .specimen-coordinates { font-size: 5px; }
+  .museum-welcome h2 { font-size: 41px; }
+}
+@media (max-width: 600px) {
+  .museum-login { display: block; }
+  .museum-login .login-story { min-height: 395px; height: 395px; padding: 23px 25px; }
+  .museum-masthead { z-index: 4; }
+  .institution-name { font-size: 6px; letter-spacing: .9px; }
+  .masthead-location { display: block; font-size: 5px; }
+  .museum-title { margin-top: 38px; width: 57%; }
+  .museum-title .eyebrow { font-size: 5px; letter-spacing: .85px; white-space: nowrap; }
+  .museum-login .museum-title h1 { font-size: 69px; margin: 17px 0 15px -3px; line-height: .9; letter-spacing: -5px; }
+  .museum-login .museum-title h1 br { display: initial; }
+  .museum-login .museum-title p { display: block; font-size: 8px; line-height: 1.8; color: #d9bbae; }
+  .login-specimen { inset: 65px -21px 50px 36%; }
+  .login-specimen .specimen-caption { left: 18px; right: 23px; bottom: 15px; }
+  .login-specimen .specimen-caption b { font-size: 14px; }
+  .login-specimen .specimen-caption small { display: none; }
+  .login-specimen .specimen-coordinates { top: 18px; left: 21px; font-size: 4px; letter-spacing: .5px; }
+  .login-specimen .specimen-coordinates > span:last-child { display: none; }
+  .login-specimen .specimen-controls button { padding: 5px 6px; font-size: 6px; min-height: 23px; }
+  .login-specimen .specimen-controls button[data-specimen=pause] { min-width: 24px; }
+  .login-specimen .specimen-disclaimer { bottom: 0; left: 18px; font-size: 4px; }
+  .museum-index { left: 25px; right: 25px; bottom: 20px; font-size: 5px; letter-spacing: 1.5px; padding-top: 13px; gap: 23px; }
+  .museum-index > span:last-child { display: block; margin-left: auto; }
+  .museum-login .login-form { min-height: auto; padding: 38px 27px 75px; }
+  .museum-login .login-card { margin: 0 auto; max-width: 420px; }
+  .login-topline { display: none; }
+  .section-index { font-size: 7px; }
+  .museum-login .login-card h2 { font-size: 34px; margin: 17px 0 13px; }
+  .museum-login .login-card > p { font-size: 11px; margin-bottom: 27px; }
+  .museum-login .login-card > p br { display: none; }
+  .museum-login .login-note { margin-top: 25px; font-size: 8px; }
+  .museum-login .login-footer { left: 27px; right: 27px; bottom: 24px; font-size: 6px; }
+  .sidebar { inset: auto 0 0; width: 100%; height: 68px; padding: 6px; background: #f4f0e8; }
+  .sidebar nav { margin: 0; }
+  .sidebar .brand { display: none; }
+  .nav-item { padding: 13px; }
+  .workspace { margin-left: 0; width: 100%; }
+  .topbar { height: 58px; }
+  .topbar b { font-size: 7px; letter-spacing: 1px; }
+  .topbar > span { max-width: 200px; font-size: 8px; }
+  .topbar-divider { margin: 0 6px; }
+  .page-heading h1 { font-size: 32px; letter-spacing: -1.3px; }
+  .page-heading p { font-size: 10px; }
+  .date-pill { font-size: 8px; padding: 8px 9px; }
+  .museum-welcome { min-height: 280px; padding: 23px 22px; }
+  .welcome-copy { width: 66%; }
+  .welcome-copy .eyebrow { font-size: 5px; letter-spacing: .9px; }
+  .museum-welcome h2 { font-size: 32px; margin-top: 22px; letter-spacing: -.9px; }
+  .museum-welcome p { font-size: 8px; max-width: 200px; }
+  .museum-welcome p br { display: block; }
+  .welcome-specimen { inset: 40px -40px 12px 57%; opacity: .85; }
+  .specimen-compact .specimen-coordinates, .specimen-compact .specimen-caption > span:first-child, .specimen-compact .specimen-disclaimer { display: none; }
+  .specimen-compact .specimen-caption { bottom: 0; left: 25px; right: 48px; justify-content: flex-end; }
+  .specimen-compact .specimen-controls button { font-size: 6px; padding: 5px 6px; min-height: 23px; }
+  .cream { margin-top: 20px; font-size: 9px; padding: 10px 13px; gap: 20px; }
+  .metric { padding: 16px; }
+  .metric strong { font-size: 25px; }
+  .metric > div { font-size: 9px; }
+  .metric small { font-size: 8px; }
+  .section-title > span { font-size: 7px; }
+  .section-title h2 { font-size: 14px; white-space: nowrap; }
+  .section-title .section-number { font-size: 6px; margin-right: 5px; }
+  .panel-heading { padding: 17px; }
+  .workspace footer { font-size: 8px; }
+  .workspace footer span { font-size: 6px; letter-spacing: .7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .product-card:hover:not(:disabled) { transform: none; }
+}
+
+.museum-login .login-home-link{display:inline-flex;align-items:center;min-height:44px;margin:0 0 22px;color:#690013;font-size:13px;text-decoration:none;gap:8px;border-bottom:1px solid #baa482}.museum-login .login-home-link:hover{color:#a00023;border-color:currentColor}.museum-login .login-home-link:focus-visible{outline:2px solid #690013;outline-offset:5px}

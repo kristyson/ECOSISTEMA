@@ -1,0 +1,40 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "museu-unicap-demonstracao",
+  "account_id": "c2556f5457f42fc5264fb5f1cb5ce211",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-11-05",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "museu-unicap-demonstracao",
+      "database_id": "1fe7210c-05b6-47e2-9ea4-d486ed57d458",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "museu-unicap-arquivos"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "triggers": {
+    "crons": []
+  },
+  "vars": {
+    "PAYMENTS_MODE": "disabled",
+    "DEMO_MODE": "true"
+  }
+}

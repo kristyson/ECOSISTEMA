@@ -1,0 +1,153 @@
+[
+  {
+    "sku": "DEMO-2026-AMONITE",
+    "name": "Réplica educativa de amonite",
+    "category": "Réplicas",
+    "price_cents": 4900,
+    "cost_cents": 1800,
+    "initial_stock": 18,
+    "min_stock": 5,
+    "description": "DEMONSTRAÇÃO — produto, preço e estoque fictícios. Uma peça para explorar a forma espiral dos fósseis e conversar sobre os antigos oceanos. Réplica fictícia; a foto mostra um espécime real de referência. Não é uma oferta real de venda.",
+    "file": "data/demo/photos/amonite.jpg",
+    "source": {
+      "title": "File:Ammonite Asteroceras.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ammonite_Asteroceras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Ammonite_Asteroceras.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Dlloyd"
+    }
+  },
+  {
+    "sku": "DEMO-2026-AMETISTA",
+    "name": "Kit de observação de ametista",
+    "category": "Kits científicos",
+    "price_cents": 3900,
+    "cost_cents": 1500,
+    "initial_stock": 24,
+    "min_stock": 5,
+    "description": "DEMONSTRAÇÃO — produto, preço e estoque fictícios. Proposta de kit educativo para observar cor, transparência e formas dos cristais. Fotografia ilustrativa de mineral real. Não é uma oferta real de venda.",
+    "file": "data/demo/photos/ametista.jpg",
+    "source": {
+      "title": "File:Quartz var Amethyst Specimen 22.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Quartz_var_Amethyst_Specimen_22.JPG/960px-Quartz_var_Amethyst_Specimen_22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Quartz_var_Amethyst_Specimen_22.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Photo by and (c)2015 Derek Ramsey (Ram-Man)"
+    }
+  },
+  {
+    "sku": "DEMO-2026-CERAMICA",
+    "name": "Réplica tátil de cerâmica ancestral",
+    "category": "Réplicas",
+    "price_cents": 6900,
+    "cost_cents": 2600,
+    "initial_stock": 12,
+    "min_stock": 5,
+    "description": "DEMONSTRAÇÃO — produto, preço e estoque fictícios. Proposta de réplica para atividades sobre formas e culturas materiais. A foto ilustra cerâmicas de outro acervo, sem vínculo com a Unicap. Não é uma oferta real de venda.",
+    "file": "data/demo/photos/ceramica.jpg",
+    "source": {
+      "title": "File:Ceramic vessels, molded - Moche pottery in the American Museum of Natural History - DSC06110.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ceramic_vessels%2C_molded_-_Moche_pottery_in_the_American_Museum_of_Natural_History_-_DSC06110.JPG/960px-Ceramic_vessels%2C_molded_-_Moche_pottery_in_the_American_Museum_of_Natural_History_-_DSC06110.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Ceramic_vessels,_molded_-_Moche_pottery_in_the_American_Museum_of_Natural_History_-_DSC06110.JPG",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Daderot"
+    }
+  },
+  {
+    "sku": "DEMO-2026-ECOBAG",
+    "name": "Ecobag de visita ao museu",
+    "category": "Vestuário e acessórios",
+    "price_cents": 3500,
+    "cost_cents": 1200,
+    "initial_stock": 32,
+    "min_stock": 5,
+    "description": "DEMONSTRAÇÃO — produto, preço e estoque fictícios. Sacola reutilizável para acompanhar livros e descobertas. Fotografia de referência; estampa e produto apenas demonstrativos. Não é uma oferta real de venda.",
+    "file": "data/demo/photos/ecobag.jpg",
+    "source": {
+      "title": "File:A BOOK BAG FOR LIFE... (26041690263).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/A_BOOK_BAG_FOR_LIFE..._%2826041690263%29.jpg/960px-A_BOOK_BAG_FOR_LIFE..._%2826041690263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:A_BOOK_BAG_FOR_LIFE..._(26041690263).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "summonedbyfells"
+    }
+  },
+  {
+    "sku": "DEMO-2026-CAMISETA",
+    "name": "Camiseta educativa – coleção museu",
+    "category": "Vestuário e acessórios",
+    "price_cents": 5900,
+    "cost_cents": 2500,
+    "initial_stock": 20,
+    "min_stock": 5,
+    "description": "DEMONSTRAÇÃO — produto, preço e estoque fictícios. Exemplo de camiseta para a coleção educativa. A fotografia é de referência e não representa estampa oficial da instituição. Não é uma oferta real de venda.",
+    "file": "data/demo/photos/camiseta.jpg",
+    "source": {
+      "title": "Camiseta branca – fotografia de referência",
+      "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1000&q=85&fm=jpg",
+      "source": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1000&q=85&fm=jpg",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "artist": "Unsplash"
+    }
+  },
+  {
+    "sku": "DEMO-2026-CADERNO",
+    "name": "Caderno de campo do explorador",
+    "category": "Papelaria",
+    "price_cents": 2490,
+    "cost_cents": 850,
+    "initial_stock": 45,
+    "min_stock": 5,
+    "description": "DEMONSTRAÇÃO — produto, preço e estoque fictícios. Para anotar observações, desenhar formas e registrar uma visita. Foto ilustrativa de cadernos, sem vínculo com o fabricante. Não é uma oferta real de venda.",
+    "file": "data/demo/photos/caderno.jpg",
+    "source": {
+      "title": "Caderno – fotografia de referência",
+      "url": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1000&q=85&fm=jpg",
+      "source": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1000&q=85&fm=jpg",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "artist": "Unsplash"
+    }
+  },
+  {
+    "sku": "DEMO-2026-LAPIS",
+    "name": "Estojo de lápis para descobertas",
+    "category": "Papelaria",
+    "price_cents": 1990,
+    "cost_cents": 650,
+    "initial_stock": 36,
+    "min_stock": 5,
+    "description": "DEMONSTRAÇÃO — produto, preço e estoque fictícios. Exemplo de material para atividades de desenho e observação da natureza. Fotografia de lápis reais usada como referência. Não é uma oferta real de venda.",
+    "file": "data/demo/photos/lapis.jpg",
+    "source": {
+      "title": "File:Colored pencils chevre.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Colored_pencils_chevre.jpg/960px-Colored_pencils_chevre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Colored_pencils_chevre.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Chevre"
+    }
+  },
+  {
+    "sku": "DEMO-2026-POSTER",
+    "name": "Prancha educativa – vida nos oceanos",
+    "category": "Publicações",
+    "price_cents": 2900,
+    "cost_cents": 900,
+    "initial_stock": 28,
+    "min_stock": 5,
+    "description": "DEMONSTRAÇÃO — produto, preço e estoque fictícios. Proposta de prancha para explorar ilustrações de história natural. Imagem histórica ilustrativa; edição e acabamento fictícios. Não é uma oferta real de venda.",
+    "file": "data/demo/photos/poster.jpg",
+    "source": {
+      "title": "File:Fish-spec-from-natural history book 02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Fish-spec-from-natural_history_book_02.jpg/960px-Fish-spec-from-natural_history_book_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Fish-spec-from-natural_history_book_02.jpg",
+      "license": "Public domain",
+      "artist": "Mark Gatesby"
+    }
+  }
+]

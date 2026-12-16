@@ -1,0 +1,9 @@
+# Use npm run setup:local para gerar uma senha local aleatória.
+ADMIN_EMAIL="admin@museu.local"
+ADMIN_PASSWORD="substitua-por-uma-senha-unica-com-16-caracteres"
+# Online: disabled (padrão), test ou live. Segredos somente no servidor.
+PAYMENTS_MODE="disabled"
+# PUBLIC_BASE_URL="https://dominio-do-museu"
+# MP_ACCESS_TOKEN="configurar-em-segredo"
+# MP_WEBHOOK_SECRET="configurar-em-segredo"
+# MP_COLLECTOR_ID="id-da-conta-institucional"
